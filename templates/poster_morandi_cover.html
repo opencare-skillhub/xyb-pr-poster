@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 765px; height: 1360px; overflow: hidden; background: #1B2422; font-family: 'Songti SC','STSong',Georgia,serif; -webkit-font-smoothing: antialiased; color: #F2ECE1; }
+  .canvas { position: relative; width: 765px; height: 1360px; overflow: hidden; }
+  .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(0.86) contrast(0.98); }
+  .scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(16,24,22,0.52) 0%, rgba(16,24,22,0.06) 36%, rgba(16,24,22,0.10) 60%, rgba(16,24,22,0.82) 100%); }
+  .top { position: relative; z-index: 2; padding: 54px 58px 0; display: flex; justify-content: space-between; align-items: center; font-family: Menlo,Monaco,monospace; font-size: 11px; letter-spacing: 2.2px; color: rgba(242,236,225,0.86); }
+  .bottom { position: absolute; z-index: 2; left: 58px; right: 58px; bottom: 60px; }
+  .title-cn { font-size: 52px; font-weight: 900; line-height: 1.18; letter-spacing: 4px; color: #F7F1E6; margin-bottom: 10px; }
+  .title-en { font-family: Georgia,serif; font-style: italic; font-size: 18px; letter-spacing: 1.2px; color: rgba(242,236,225,0.84); margin-bottom: 20px; }
+  .tagline { font-family: 'PingFang SC',sans-serif; font-size: 14px; line-height: 1.75; color: rgba(242,236,225,0.88); max-width: 540px; padding-left: 14px; border-left: 2px solid rgba(243,182,92,0.75); margin-bottom: 28px; }
+  .credits { display: flex; align-items: center; justify-content: space-between; padding-top: 18px; border-top: 1px solid rgba(242,236,225,0.22); }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .logo-wrap { width: 46px; height: 46px; border-radius: 50%; background: rgba(255,255,255,0.92); padding: 4px; }
+  .logo-wrap img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .brand-name { font-family: 'PingFang SC',sans-serif; font-size: 13.5px; font-weight: 700; color: #F7F1E6; letter-spacing: 1px; }
+  .brand-sub { font-family: Menlo,Monaco,monospace; font-size: 10px; color: rgba(242,236,225,0.68); margin-top: 2px; }
+  .meta { font-family: Menlo,Monaco,monospace; font-size: 10.5px; color: rgba(242,236,225,0.72); letter-spacing: 1.2px; text-align: right; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <img class="bg" src="{{PHOTO_URL}}" alt="">
+  <div class="scrim"></div>
+  <div class="top"><span>{{TOP_LEFT_META}}</span><span>{{TOP_RIGHT_META}}</span></div>
+  <div class="bottom">
+    <div class="title-cn">{{TITLE_CN}}</div>
+    <div class="title-en">{{TITLE_EN}}</div>
+    <div class="tagline">{{TAGLINE}}</div>
+    <div class="credits">
+      <div class="brand">
+        <div class="logo-wrap"><img src="{{XYB_LOGO_URL}}" alt="小胰宝 Logo"></div>
+        <div><div class="brand-name">小胰宝 · 小X宝社区</div><div class="brand-sub">AI + HUMANITY</div></div>
+      </div>
+      <div class="meta">{{LOCATION_META}}<br>{{DATE_META}}</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

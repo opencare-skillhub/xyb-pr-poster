@@ -1,0 +1,55 @@
+---
+name: xyb-pr-poster
+description: 小胰宝 / 小X宝社区公益宣传与招募海报生成技能。支持多模板、多风格（简约留白 Zine、Morandi 电影感、Zine 风景实景拼贴、Zine 影像蒸馏人文、renjian 暖橙油画棒、浅绿大纲广告展陈、handraw 手绘风格路由）。严格执行「AI 只画无字背景/插画 + 程序精排中文字 + 原始 xyb_logo.png 直贴」铁律，一键渲染 2K 海报 PNG 与微信转发轻量 JPG。
+metadata:
+  version: "1.0.0"
+  org: "opencare-skillhub"
+---
+
+# 小胰宝公益宣传海报技能（xyb-pr-poster）
+
+专为**小胰宝 / 小X宝社区**的开源发布、志愿者招募、活动预告、技能宣发与人文故事海报设计。
+
+## 两条铁律（最高优先级）
+
+1. **AI 图内禁字禁 Logo**：调用生图模型（`gemini-api -m gemini-nano-banana-3` 或宿主内置生图工具）时，只生成**无文字、无数字、无印章、无 logo**的底图或插画；中文标题、任务卡、数据条、二维码说明和部署提示词一律通过 HTML/CSS 模板 + Chrome headless `@2x` 精确渲染。
+2. **XYB Logo 原图直贴**：品牌头像统一使用本技能内置的 [assets/xyb_logo.png](assets/xyb_logo.png)（512×512 透明底标准小机器人），**绝不让生图模型重绘 logo**。
+
+## 风格与模板路由
+
+| 风格关键词 | 模板文件 | 视觉特征 | 适合场景 |
+|---|---|---|---|
+| **广告海报 / KPI / 技能宣发 / 大纲绿** | `templates/poster_minimal_ad.html` | 手作浅绿纸底 + 大字 KPI 横幅 + 齐排 4 样张（零重叠）+ 三栏价值主张 + 一句话部署框 | 开源发布、技能包推荐、版本更新宣发 |
+| **暖橙 / 橙暖爱 / 招募 / 任务卡 / 人文陪伴** | `templates/poster_orange_recruit.html` | `renjian-guancha` 暖橙油画棒插画 + `#FBF4E8` 暖米底 + 暖阳圆盘 + 2×3 任务卡 + 双手萤火虫尾图 | 志愿者招募、公益项目任务卡、照护陪伴宣传 |
+| **简约 / 纸感留白 / 微编辑 / 诗性** | `templates/poster_zine_minimal.html` | 70–90% 暖纸大留白 + 单一视觉焦点 + 1 处高饱和点缀色 + 克制双语微排版 | 金句卡、活动预告、轻量品牌宣导、纪念日海报 |
+| **Morandi / 电影感 / 风景 / 纪实人文** | `templates/poster_morandi_cover.html` | 全幅真实照片/氛围画 + 低饱和电影感衬线大字 + 极简元信息 | 线下活动回顾、展厅/人物/城市纪实、故事封面 |
+| **实景拼贴（Zine 风景）** | 参考 `references/styles.md` §5 | 真实照片作锚 + 手撕纤维纸边 + 大面积简化插画场 + 单色结构 | 活动实拍再创作、医院/社区/风景海报 |
+| **影像蒸馏（Zine 人文）** | 参考 `references/styles.md` §6 | 不嵌入照片，只提炼情绪内核与抽象隐喻 + 墨线与饱和色块 | 公益议题、患者心声、情绪支持概念海报 |
+| **手绘选风（Handraw 路由）** | 参考 `references/styles.md` §7 | 仅做主题→风格初筛（需要时联动本机 `handraw-style-router`） | 不确定画风、想给系列海报换新鲜感时 |
+
+> 完整配色 Token、布局原则与避坑点见 `references/styles.md`；各风格无字生图提示词骨架见 `references/prompt-templates.md`。
+
+## 标准执行流程（5 步出图）
+
+1. **先定内容与数据边界**：提炼主标题（≤10 字）、副标题/一句定位、最多 4 个核心 KPI、卡片清单（每卡 1 句核心目标）和「讨论稿 / 暂定 / 待确认」等诚实边界；严禁编造数字、姓名、二维码或承诺。
+2. **选风格与构图**：按上表挑 1 套模板与配色。**严禁卡片斜向堆叠互相遮挡文字/标签**；优先采用齐排网格（4 栏样张 / 2×3 任务卡 / 3 栏价值主张）。
+3. **生成无字背景或插画**：
+   - 使用 `references/prompt-templates.md` 对应的无字提示词；
+   - 默认后端：本机有 `gemini-api` 时用 `gemini-api image "<prompt>" -m gemini-nano-banana-3 --aspect-ratio 9:16 --image-size 2K --out bg.jpg`（横幅插画用 `16:9` 或 `4:3`）；
+   - 无生图凭据时先跑 `which gemini-api && gemini-api whoami`，不可用则输出完整提示词清单，不假装已生图。
+4. **填模板并渲染 2K 海报**：
+   ```bash
+   python3 scripts/render_poster.py <filled.html> <output.png> --jpg <output_wx.jpg>
+   ```
+   默认逻辑画布 `765×1360 @2x` = **`1530×2720 PNG`**；加 `--jpg` 自动另出适合微信转发的 `1080×1920` 轻量 JPG。
+5. **验收（必做）**：
+   - 跑 `python3 scripts/check_poster.py <filled.html> <output.png>` 检查无占位符残留、logo 存在、尺寸正确；
+   - **亲自用读图工具目视检查成图**：确认无文字截断、无孤字难看折行、草纹/插画不压关键文字、logo 清晰未变形。
+
+## 许可与致谢
+
+本技能沉淀并致谢以下开源/社区技能的方法论（限**开源公益 / 个人非商用**，商用推广另行授权）：
+- `gc-minimal-zine-poster-v0-3`（简约纸感留白微编辑海报）
+- `zine-sam-museum` / `scenes-gathered-zine-v1-3` / `scene-distillation-zine-v1-3` / `morandi-cinematic-poster-zeejay`（Zine 风景拼贴 / 影像蒸馏 / Morandi 电影感）
+- `renjian-guancha`（`橙暖爱` 油画棒治愈手绘与暖阳配色 token）
+- `handraw-style-router`（主题到手绘风格五选一路由思路）
