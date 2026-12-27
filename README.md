@@ -41,6 +41,6 @@ xyb-pr-poster/
 - `gc-minimal-zine-poster-v0-3`（简约纸感留白微编辑）
 - `zine-sam-museum` / `scenes-gathered-zine-v1-3` / `scene-distillation-zine-v1-3` / `morandi-cinematic-poster-zeejay`（Zeejay0，个人非商用）
 - `renjian-guancha`（`橙暖爱` 油画棒治愈手绘预设）
-- `handraw-style-router`（手绘风格初筛路由方法）
+- `handraw-style-router` / `handraw-style-prompter`（源自 [yang0/handraw-style](https://github.com/yang0/handraw-style)，作者 **yang0**，**MIT License with Attribution**——免费可商用，须保留原作者署名与仓库链接）
 
 > 许可边界：Zine / Minimal Zine / 橙暖爱相关视觉配方限**开源公益 / 个人非商用**，商用推广须另行授权。

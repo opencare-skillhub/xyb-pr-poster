@@ -52,4 +52,4 @@ metadata:
 - `gc-minimal-zine-poster-v0-3`（简约纸感留白微编辑海报）
 - `zine-sam-museum` / `scenes-gathered-zine-v1-3` / `scene-distillation-zine-v1-3` / `morandi-cinematic-poster-zeejay`（Zine 风景拼贴 / 影像蒸馏 / Morandi 电影感）
 - `renjian-guancha`（`橙暖爱` 油画棒治愈手绘与暖阳配色 token）
-- `handraw-style-router`（主题到手绘风格五选一路由思路）
+- `handraw-style-router` / `handraw-style-prompter`（源自 [yang0/handraw-style](https://github.com/yang0/handraw-style)，作者 **yang0**，**MIT License with Attribution**——免费可商用，须保留原作者署名与仓库链接）
