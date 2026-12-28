@@ -47,24 +47,24 @@
 
 ## 7. Handraw 10 款社区精选速查表（简称口诀版）
 - **来源**：`yang0/handraw-style`（`v1.9.26`，396 款中严选 10 款；MIT License with Attribution——免费可商用，须保留原作者 **yang0** 署名与仓库链接）。
-- **记忆口诀**：**主力三款「暖橙 · 彩铅 · 单线」**，扩展七款 **「水记 · 墨诗 · 孔版 · 贴纸 · 漫绘 · 民俗 · 冷逗」**。做图时直接喊 **2 字简称**，无需背编号。
+- **记忆口诀**：**主力三款「暖橙 · 彩铅 · 专业」**，扩展七款 **「心理 · 墨诗 · 小红书 · 贴纸 · 漫绘 · 民俗 · 幽默」**。做图时直接喊简称，无需背编号。
 
 ### 主力 3 款（小胰宝主号日常闭眼用）
 | 简称 | 编号 | 风格名 | 适合场景 |
 |---|---|---|---|
 | **暖橙** | `FH-034` | 油画棒治愈手绘（`Oil-Pastel Healing Illustration`） | 志愿者招募、公益陪伴（`橙暖爱` 同款核心风） |
 | **彩铅** | `FH-015` | 彩铅日记（`Colored Pencil Diary`） | 日常照护、营养科普、温馨薄荷/米白风 |
-| **单线** | `FA-002` | 智性单线概念社论（`Conceptual Continuous-Line Editorial`） | 医学机制、前沿研究、临床解读 |
+| **专业** | `FA-002` | 智性单线概念社论（`Conceptual Continuous-Line Editorial`） | 医学机制、前沿研究、临床解读 |
 
 ### 扩展 7 款（按栏目/社区切换）
 | 简称 | 编号 | 风格名 | 适合场景 |
 |---|---|---|---|
-| **水记** | `FA-021` | 柔和水彩手记（`Watercolor Handwritten Life Notes`） | 心理子社区、情绪支持 |
+| **心理** | `FA-021` | 柔和水彩手记（`Watercolor Handwritten Life Notes`） | 心理子社区、情绪支持 |
 | **墨诗** | `FA-038` | 极简诗意墨线小品（`Minimalist Poetic Ink Line Doodle`） | 长文随笔、人间观察 |
-| **孔版** | `FH-013` | 双色孔版手绘（`Two-Color Risograph Drawing`） | 小红书封面、播客、开源快讯 |
+| **小红书** | `FH-013` | 双色孔版手绘（`Two-Color Risograph Drawing`） | 小红书封面、播客、开源快讯 |
 | **贴纸** | `FB-023` | 手绘水彩贴纸（`Whimsical Watercolor Die-Cut Sticker Cartoon`） | 新手教程、步骤图标、病友群标 |
 | **漫绘** | `FE-032` | 细腻青春叙事漫画（`Delicate Youth Narrative Comic`） | 人物访谈、校园招募、病友故事 |
 | **民俗** | `FB-013` | 民俗线描植物绘本（`Folk-Line Decorative Storybook`） | 博物馆、器物、文化人文线 |
-| **冷逗** | `FA-001` | 松散冷幽默涂鸦（`Playful Deadpan Doodle`） | 辟谣、问答、轻松互动 |
+| **幽默** | `FA-001` | 松散冷幽默涂鸦（`Playful Deadpan Doodle`） | 辟谣、问答、轻松互动 |
 
 > 注：提示词中**不要写 `FH-034` 等编号**，只取对应 `generation_name` 与视觉特征；需要更多风格时再查 `~/.agents/skills/handraw-style-prompter/references/styles.json`。
