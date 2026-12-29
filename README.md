@@ -14,16 +14,18 @@ xyb-pr-poster/
 ├── README.md                         # 本说明与一句话部署提示词
 ├── assets/xyb_logo.png               # 小胰宝标准机器人 logo（512×512 透明底）
 ├── references/
-│   ├── styles.md                     # 7 套风格定义、配色 Token 与 10 款手绘简称速查表
+│   ├── styles.md                     # 8 套风格定义、配色 Token 与 10 款手绘简称速查表
+│   ├── campaign-series.md            # 套图招募系列规范（00→01–06→07 / JSON 契约 / 校验清单）
 │   └── prompt-templates.md           # 各风格无字生图提示词骨架与强负面词
 ├── templates/
 │   ├── poster_minimal_ad.html        # 模板 1：浅绿大纲广告海报（KPI + 4 样张 + 3 理由 + 一句话部署）
 │   ├── poster_orange_recruit.html    # 模板 2：renjian 暖橙招募任务卡（油画棒主图 + 2×3 任务卡 + 双手尾图）
 │   ├── poster_zine_minimal.html      # 模板 3：简约纸感留白微编辑 Zine 海报
-│   └── poster_morandi_cover.html     # 模板 4：Morandi 电影感 / 人文风景海报
+│   ├── poster_morandi_cover.html     # 模板 4：Morandi 电影感 / 人文风景海报
+│   └── poster_campaign_card.html     # 模板 5：套图招募单任务卡（羽化插画 + 斜体编号 + 暖杏页脚）
 ├── scripts/
 │   ├── render_poster.py              # Chrome headless 2x 渲染 PNG + 可选轻量 JPG
-│   └── check_poster.py               # 占位符 / 图片路径 / Logo / 尺寸校验
+│   └── check_poster.py               # 占位符 / 图片路径 / HTTPS / campaign.json / 溢出检测
 └── examples/
     ├── xyb_skill_ad_poster.jpg        # 案例 1：小胰宝公众号排版技能广告海报（浅绿大纲版）
     ├── xyb_firefly_recruit_orange.jpg # 案例 2：开源萤火虫计划志愿者招募海报（暖橙版）
@@ -55,6 +57,7 @@ xyb-pr-poster/
 - `zine-sam-museum` / `scenes-gathered-zine-v1-3` / `scene-distillation-zine-v1-3` / `morandi-cinematic-poster-zeejay`（Zeejay0，个人非商用）
 - `renjian-guancha`（`橙暖爱` 油画棒治愈手绘预设）
 - `handraw-style-router` / `handraw-style-prompter`（源自 [yang0/handraw-style](https://github.com/yang0/handraw-style)，作者 **yang0**，**MIT License with Attribution**——免费可商用，须保留原作者署名与仓库链接）
+- `GCC-xyb-poster`（源自社区志愿者 **Careyww** 的 [`opencare-skillhub/GCC-xyb-poster`](https://github.com/opencare-skillhub/GCC-xyb-poster)——吸收套图叙事顺序、羽化遮罩、JSON 配置解耦与自动溢出/强调词校验思路；未复制 GCC 标志与私有插画）
 
 > 许可边界：Zine / Minimal Zine / 橙暖爱相关视觉配方限**开源公益 / 个人非商用**，商用推广须另行授权。
 

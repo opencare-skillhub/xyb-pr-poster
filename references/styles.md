@@ -1,4 +1,4 @@
-# xyb-pr-poster 风格与配色指南（7 套体系）
+# xyb-pr-poster 风格与配色指南（8 套体系）
 
 > 统一原则：**AI 只负责无字纸感底图 / 插画；中英文排版、KPI 数字、任务卡与小胰宝 Logo 由 HTML 模板精准合成。**
 
@@ -68,3 +68,8 @@
 | **幽默** | `FA-001` | 松散冷幽默涂鸦（`Playful Deadpan Doodle`） | 辟谣、问答、轻松互动 |
 
 > 注：提示词中**不要写 `FH-034` 等编号**，只取对应 `generation_name` 与视觉特征；需要更多风格时再查 `~/.agents/skills/handraw-style-prompter/references/styles.json`。
+
+## 8. 套图招募系列 · 温暖羊皮纸（`poster_campaign_card.html`）
+- **简称**：**`套图`**（联名活动 / 多岗位轮播招募 / 申请指南系列）。
+- **来源**：致谢社区志愿者 **Careyww** 的 [`opencare-skillhub/GCC-xyb-poster`](https://github.com/opencare-skillhub/GCC-xyb-poster)（仅吸收结构顺序、羽化遮罩、配置解耦与校验门禁，未复制 GCC 标志与私有插画）。
+- **完整规范**：见同目录 [campaign-series.md](campaign-series.md)（`00→01–06→07` 顺序、`campaign.json` 最小契约、暖米 `#FAF2E2` + 深林绿 `#1E4D3E` + 柿子橙 `#BA521B` + 暖杏页脚 `#FAE7C9`）。

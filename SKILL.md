@@ -2,7 +2,7 @@
 name: xyb-pr-poster
 description: 小胰宝 / 小X宝社区公益宣传与招募海报生成技能。支持多模板、多风格（简约留白 Zine、Morandi 电影感、Zine 风景实景拼贴、Zine 影像蒸馏人文、renjian 暖橙油画棒、浅绿大纲广告展陈、handraw 手绘风格路由）。严格执行「AI 只画无字背景/插画 + 程序精排中文字 + 原始 xyb_logo.png 直贴」铁律，一键渲染 2K 海报 PNG 与微信转发轻量 JPG。
 metadata:
-  version: "1.0.0"
+  version: "1.2.0"
   org: "opencare-skillhub"
 ---
 
@@ -26,6 +26,7 @@ metadata:
 | **实景拼贴（Zine 风景）** | 参考 `references/styles.md` §5 | 真实照片作锚 + 手撕纤维纸边 + 大面积简化插画场 + 单色结构 | 活动实拍再创作、医院/社区/风景海报 |
 | **影像蒸馏（Zine 人文）** | 参考 `references/styles.md` §6 | 不嵌入照片，只提炼情绪内核与抽象隐喻 + 墨线与饱和色块 | 公益议题、患者心声、情绪支持概念海报 |
 | **手绘选风（10 款简称）** | 参考 `references/styles.md` §7 | 主力 3 款：**暖橙 / 彩铅 / 专业**；扩展 7 款：**心理 / 墨诗 / 小红书 / 贴纸 / 漫绘 / 民俗 / 幽默** | 直接喊简称即可选风，无需背 396 个编号 |
+| **套图 / 招募系列 / 联名活动** | `templates/poster_campaign_card.html` + `references/campaign-series.md` | 温暖羊皮纸系 `00 封面 → 01–06 单任务卡 → 07 申请指南` + 羽化遮罩插画 + 暖杏统一页脚 + `campaign.json` 驱动 | 多岗位/多方向成套轮播招募（致谢 Careyww / `GCC-xyb-poster`） |
 
 > 完整配色 Token、布局原则与避坑点见 `references/styles.md`；各风格无字生图提示词骨架见 `references/prompt-templates.md`。
 
@@ -53,3 +54,4 @@ metadata:
 - `zine-sam-museum` / `scenes-gathered-zine-v1-3` / `scene-distillation-zine-v1-3` / `morandi-cinematic-poster-zeejay`（Zine 风景拼贴 / 影像蒸馏 / Morandi 电影感）
 - `renjian-guancha`（`橙暖爱` 油画棒治愈手绘与暖阳配色 token）
 - `handraw-style-router` / `handraw-style-prompter`（源自 [yang0/handraw-style](https://github.com/yang0/handraw-style)，作者 **yang0**，**MIT License with Attribution**——免费可商用，须保留原作者署名与仓库链接）
+- `GCC-xyb-poster`（源自社区志愿者 **Careyww** 的 [`opencare-skillhub/GCC-xyb-poster`](https://github.com/opencare-skillhub/GCC-xyb-poster)——吸收其套图叙事顺序、羽化遮罩、JSON 配置解耦与自动溢出/强调词校验思路；未复制 GCC 标志与私有插画）
