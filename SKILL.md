@@ -15,6 +15,11 @@ metadata:
 1. **AI 图内禁字禁 Logo**：调用生图模型（`gemini-api -m gemini-nano-banana-3` 或宿主内置生图工具）时，只生成**无文字、无数字、无印章、无 logo**的底图或插画；中文标题、任务卡、数据条、二维码说明和部署提示词一律通过 HTML/CSS 模板 + Chrome headless `@2x` 精确渲染。
 2. **XYB Logo 原图直贴**：品牌头像统一使用本技能内置的 [assets/xyb_logo.png](assets/xyb_logo.png)（512×512 透明底标准小机器人），**绝不让生图模型重绘 logo**。
 
+## 两大主流形态（先选形态，再选画风）
+
+1. **单主体海报（一图说清）**：一个核心视觉主体 + 一句主标题 + 极简要点，适合主视觉、宣传宣发、招募总览、金句卡、电影感封面（`poster_minimal_ad` / `poster_orange_recruit` / `poster_zine_minimal` / `poster_morandi_cover`）。
+2. **多图连环画 / 套图海报（一幕一图，滑着看）**：`00 引子 → 01–06 分幕 → 07 收尾/行动`，适合招募岗位卡、照护科普连环画、患者故事、分步教程（`poster_campaign_card` + `references/campaign-series.md`）。
+
 ## 风格与模板路由
 
 | 风格关键词 | 模板文件 | 视觉特征 | 适合场景 |
@@ -26,7 +31,7 @@ metadata:
 | **实景拼贴（Zine 风景）** | 参考 `references/styles.md` §5 | 真实照片作锚 + 手撕纤维纸边 + 大面积简化插画场 + 单色结构 | 活动实拍再创作、医院/社区/风景海报 |
 | **影像蒸馏（Zine 人文）** | 参考 `references/styles.md` §6 | 不嵌入照片，只提炼情绪内核与抽象隐喻 + 墨线与饱和色块 | 公益议题、患者心声、情绪支持概念海报 |
 | **手绘选风（10 款简称）** | 参考 `references/styles.md` §7 | 主力 3 款：**暖橙 / 彩铅 / 专业**；扩展 7 款：**心理 / 墨诗 / 小红书 / 贴纸 / 漫绘 / 民俗 / 幽默** | 直接喊简称即可选风，无需背 396 个编号 |
-| **套图 / 招募系列 / 联名活动** | `templates/poster_campaign_card.html` + `references/campaign-series.md` | 温暖羊皮纸系 `00 封面 → 01–06 单任务卡 → 07 申请指南` + 羽化遮罩插画 + 暖杏统一页脚 + `campaign.json` 驱动 | 多岗位/多方向成套轮播招募（致谢 Careyww / `GCC-xyb-poster`） |
+| **套图 / 连环画 / 多图轮播 / 联名招募** | `templates/poster_campaign_card.html` + `references/campaign-series.md` | 温暖羊皮纸系 `00 引子 → 01–06 一幕一图 → 07 收尾/行动` + 羽化遮罩插画 + 暖杏统一页脚 + `campaign.json` 驱动 | 岗位招募套图、照护科普连环画、患者故事与分步教程（致谢 Careyww / `GCC-xyb-poster`） |
 
 > 完整配色 Token、布局原则与避坑点见 `references/styles.md`；各风格无字生图提示词骨架见 `references/prompt-templates.md`。
 
