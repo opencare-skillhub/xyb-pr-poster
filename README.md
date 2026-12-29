@@ -31,9 +31,20 @@ xyb-pr-poster/
 
 ## 志愿者一句话部署提示词
 
+### 推荐版（含 10 款简称口诀）
+
 ```text
-请克隆 https://github.com/opencare-skillhub/xyb-pr-poster.git 到 ~/.agents/skills/xyb-pr-poster，以后做小胰宝宣传或招募海报时按 SKILL.md 选风格与模板，用无字背景/插画 + HTML 渲染 2K 海报，并保留原始 xyb_logo.png。
+请帮我克隆 https://github.com/opencare-skillhub/xyb-pr-poster.git 到 ~/.agents/skills/xyb-pr-poster。以后做小胰宝宣传或招募海报时，按 SKILL.md 选风格与模板，AI 只画无字底图/插画、中文用 HTML 渲染 2K 海报，并保留原始 xyb_logo.png；如果我直接说风格简称（暖橙/彩铅/专业/心理/墨诗/小红书/贴纸/漫绘/民俗/幽默），按 references/styles.md §7 匹配。
 ```
+
+### 精简版
+
+```text
+安装技能 https://github.com/opencare-skillhub/xyb-pr-poster.git 到 ~/.agents/skills/xyb-pr-poster，后续做小胰宝海报按 SKILL.md 执行，用无字插画 + HTML 出 2K 海报并原样贴 xyb_logo.png。
+```
+
+> **10 款风格口诀**：主力三款 `暖橙 · 彩铅 · 专业` ｜ 扩展七款 `心理 · 墨诗 · 小红书 · 贴纸 · 漫绘 · 民俗 · 幽默`（详表见 `references/styles.md` §7）。
+> **生图提示**：生图需要本机有可用生图能力（如 `gemini-api` 或宿主内置生图工具）；没有凭据时会自动输出完整的无字英文提示词清单，不会假装已出图。
 
 ## 致谢与许可
 
