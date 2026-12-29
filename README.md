@@ -1,6 +1,12 @@
 # xyb-pr-poster
 
-小胰宝 / 小X宝社区公益宣传与志愿者招募海报技能。把多套视觉风格（简约留白 Zine、Morandi 电影感、Zine 风景拼贴、Zine 影像蒸馏人文、renjian 暖橙油画棒、浅绿大纲广告展陈）整合进一套可复用工作流：
+小胰宝 / 小X宝社区公益宣传与志愿者招募海报技能（当前版本 `v1.3.0`）。支持**三大主流形态**：
+
+1. **单主体海报（一图说清）**：主视觉、宣传宣发、招募总览、金句卡、电影感封面
+2. **多图连环画 / 套图海报（一幕一图，滑着看）**：`00 引子 → 01–06 分幕 → 07 收尾` 岗位招募与科普故事套图
+3. **多图合并一图（一图看全）**：`2×3` / `2×2` / `1×4` 齐排零重叠总览图，适合朋友圈与微信群一图转发
+
+把多套视觉风格（简约留白 Zine、Morandi 电影感、Zine 风景拼贴、Zine 影像蒸馏人文、renjian 暖橙油画棒、浅绿大纲广告展陈）整合进一套可复用工作流：
 
 - **AI 只画无字底图 / 插画**（严防错别字与假印章）
 - **HTML/CSS + Chrome `@2x` 精排中英双语文字**（默认 `1530×2720 PNG`，可选导出微信转发 `1080×1920 JPG`）
@@ -12,6 +18,7 @@
 xyb-pr-poster/
 ├── SKILL.md                          # 技能入口、铁律、路由与 5 步出图流程
 ├── README.md                         # 本说明与一句话部署提示词
+├── CHANGELOG.md                      # 版本更新日志
 ├── assets/xyb_logo.png               # 小胰宝标准机器人 logo（512×512 透明底）
 ├── references/
 │   ├── styles.md                     # 8 套风格定义、配色 Token 与 10 款手绘简称速查表
@@ -22,7 +29,8 @@ xyb-pr-poster/
 │   ├── poster_orange_recruit.html    # 模板 2：renjian 暖橙招募任务卡（油画棒主图 + 2×3 任务卡 + 双手尾图）
 │   ├── poster_zine_minimal.html      # 模板 3：简约纸感留白微编辑 Zine 海报
 │   ├── poster_morandi_cover.html     # 模板 4：Morandi 电影感 / 人文风景海报
-│   └── poster_campaign_card.html     # 模板 5：套图招募单任务卡（羽化插画 + 斜体编号 + 暖杏页脚）
+│   ├── poster_campaign_card.html     # 模板 5：套图招募单任务卡（羽化插画 + 斜体编号 + 暖杏页脚）
+│   └── poster_grid_merge.html        # 模板 6：多图合并一图总览（2×3 / 2×2 / 1×4 零重叠网格）
 ├── scripts/
 │   ├── render_poster.py              # Chrome headless 2x 渲染 PNG + 可选轻量 JPG
 │   └── check_poster.py               # 占位符 / 图片路径 / HTTPS / campaign.json / 溢出检测
