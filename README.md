@@ -25,8 +25,10 @@ xyb-pr-poster/
 │   ├── render_poster.py              # Chrome headless 2x 渲染 PNG + 可选轻量 JPG
 │   └── check_poster.py               # 占位符 / 图片路径 / Logo / 尺寸校验
 └── examples/
-    ├── xyb_skill_ad_poster.jpg       # 案例 1：小胰宝公众号排版技能广告海报
-    └── xyb_firefly_recruit_orange.jpg # 案例 2：开源萤火虫计划志愿者招募海报
+    ├── xyb_skill_ad_poster.jpg        # 案例 1：小胰宝公众号排版技能广告海报（浅绿大纲版）
+    ├── xyb_firefly_recruit_orange.jpg # 案例 2：开源萤火虫计划志愿者招募海报（暖橙版）
+    ├── xyb_pr_poster_mint.jpg         # 案例 3：xyb-pr-poster 技能宣传海报（薄荷绿手绘窗景版）
+    └── xyb_humor_winter_poster.jpg    # 案例 4：暖心过冬科普海报（幽默冷脸涂鸦版）
 ```
 
 ## 志愿者一句话部署提示词
