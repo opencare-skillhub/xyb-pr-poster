@@ -14,7 +14,7 @@ xyb-pr-poster/
 ├── README.md                         # 本说明与一句话部署提示词
 ├── assets/xyb_logo.png               # 小胰宝标准机器人 logo（512×512 透明底）
 ├── references/
-│   ├── styles.md                     # 7 套风格定义与配色 Token
+│   ├── styles.md                     # 7 套风格定义、配色 Token 与 10 款手绘简称速查表
 │   └── prompt-templates.md           # 各风格无字生图提示词骨架与强负面词
 ├── templates/
 │   ├── poster_minimal_ad.html        # 模板 1：浅绿大纲广告海报（KPI + 4 样张 + 3 理由 + 一句话部署）
@@ -57,3 +57,5 @@ xyb-pr-poster/
 - `handraw-style-router` / `handraw-style-prompter`（源自 [yang0/handraw-style](https://github.com/yang0/handraw-style)，作者 **yang0**，**MIT License with Attribution**——免费可商用，须保留原作者署名与仓库链接）
 
 > 许可边界：Zine / Minimal Zine / 橙暖爱相关视觉配方限**开源公益 / 个人非商用**，商用推广须另行授权。
+
+❤️小胰宝社区志愿者Sam老师爱心发电，贡献本项目。
